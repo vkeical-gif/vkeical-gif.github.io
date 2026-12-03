@@ -1,6 +1,14 @@
 {
-  "turnamen": "FUN MATCH CUP",
+  "turnamen": "FUN MATCH ",
   "babak": "GRAND FINAL",
-  "kiri":  { "nama": "ASEKK",       "sub": "KURVAI", "skor": 1 },
-  "kanan": { "nama": "TIM NEBULA",  "sub": "KILLER", "skor": 0 }
+  "kiri": {
+    "nama": "ASEKK",
+    "sub": "KURVAI",
+    "skor": 1
+  },
+  "kanan": {
+    "nama": "TIM NEBULA",
+    "sub": "KILLER",
+    "skor": 0
+  }
 }
